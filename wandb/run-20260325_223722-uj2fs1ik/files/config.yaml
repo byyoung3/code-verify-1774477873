@@ -1,0 +1,51 @@
+_wandb:
+    value:
+        cli_version: 0.25.1
+        e:
+            4yh0wu74dmv0xght3gepnb3wwaxnbkwg:
+                codePath: snippet_wandb.py
+                codePathLocal: snippet_wandb.py
+                cpu_count: 6
+                cpu_count_logical: 12
+                cudaVersion: "13.1"
+                disk:
+                    /:
+                        total: "32212254720"
+                        used: "1237397504"
+                email: byyoung3@gmail.com
+                executable: /root/.pyenv/versions/3.10.14/bin/python3
+                git:
+                    remote: https://byyoung3:@github.com/byyoung3/code-verify-1774477873.git
+                gpu: NVIDIA GeForce RTX 3060
+                gpu_count: 1
+                gpu_nvidia:
+                    - architecture: Ampere
+                      cudaCores: 3584
+                      memoryTotal: "12884901888"
+                      name: NVIDIA GeForce RTX 3060
+                      uuid: GPU-f9ab27cc-545b-2146-54ac-6e6a39cbe46b
+                host: ed1728d126c8
+                memory:
+                    total: "33555304448"
+                os: Linux-5.15.0-164-generic-x86_64-with-glibc2.31
+                program: /root/repo/snippet_wandb.py
+                python: CPython 3.10.14
+                root: /root/repo
+                startedAt: "2026-03-25T22:37:22.241929Z"
+                writerId: 4yh0wu74dmv0xght3gepnb3wwaxnbkwg
+        m: []
+        python_version: 3.10.14
+        t:
+            "3":
+                - 2
+                - 16
+            "4": 3.10.14
+            "5": 0.25.1
+            "12": 0.25.1
+            "13": linux-x86_64
+coordinator_model:
+    value: together/THUDM/GLM-4.7
+name:
+    value: glm_planner_glm_workers
+worker_model:
+    value: together/THUDM/GLM-4.7
